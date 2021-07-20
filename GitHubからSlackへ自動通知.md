@@ -1,5 +1,4 @@
-# GitHubからSlackへ自動通知
-## できること
+### できること
 issue, prなどの操作があった時、自動的にSlackにメッセージが飛ぶようにする
 
 ## 手順、やりかた
@@ -21,7 +20,4 @@ issue, prなどの操作があった時、自動的にSlackにメッセージが
 ## リンク、情報源
 [slackとgithubの連携](https://qiita.com/unsoluble_sugar/items/e42ac352400598a24915)
 
-# brabioについて
-+ メンバー権限は管理者,スタッフ (閲覧だけならばゲスト)
-+ 管理者はタスクの変更作業が可
-+ スタッフはタスクの追加のみ可
+#github #slack
