@@ -21,5 +21,5 @@ git commit -m "コメント"
 `git push origin ブランチ名`
 
 6. githubに移動してリポジトリを確認 create new pullrequestを押す
- +　見当たらない場合は、Pull request → create new pullrequest → ブランチを指定
+ + 見当たらない場合は、Pull request → create new pullrequest → ブランチを指定
 7. コメントを記入してプルリク送信
