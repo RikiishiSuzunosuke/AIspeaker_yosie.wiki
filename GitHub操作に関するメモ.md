@@ -23,3 +23,7 @@ git commit -m "コメント"
 6. githubに移動してリポジトリを確認 create new pullrequestを押す
  + 見当たらない場合は、Pull request → create new pullrequest → ブランチを指定
 7. コメントを記入してプルリク送信
+
+【追記】
++ pullが反映されない場合
+　→ コミットされていない作業が残ってしまっているため、add, commitの操作をしてから、改めてpullする
