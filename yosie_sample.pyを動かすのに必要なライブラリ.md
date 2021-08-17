@@ -2,8 +2,8 @@
 + lxml
 + numpy
 + tensorflow
-+ 
-+ 
-+ 
++ random
++ re
++ requests
 + 
 
