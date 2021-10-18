@@ -1,5 +1,5 @@
-OpenJTalkの.shファイルに、テキストファイルを設定するとテキストファイルの中身を読み上げてくれる。<br>
-ただし、改行には対応していない。<br>
+OpenJTalkの.shファイルに、テキストファイルを設定するとテキストファイルの中身を読み上げてくれる。  
+ただし、改行には対応していない。  
 `#!/bin/bash
 tempfile=`tempfile`
 option="-m /usr/share/hts-voice/mei/mei_happy.htsvoice \
