@@ -1,8 +1,8 @@
 スクレイピングのコード(scraping.py)と、OpenJtalk(jtalk.sh)を一括して動かしたい。  
 方法としては、二つを一つのシェルスクリプトで実行する。メイン機能の根幹となるので、名前をyosie.shとして作成した。  
-`#!/bin/bash  
-python3 scraping.py  
-./jtalk.sh`  
+`#!/bin/bash`  
+`python3 scraping.py`  
+`./jtalk.sh`  
 yosie.shの中身はコードにも保存してある。  
 これだけで連続処理をしてくれるが、試しに実行してみたら動かなかった。  
 原因はyosie.shではなく、jtalk.shにあった。  
