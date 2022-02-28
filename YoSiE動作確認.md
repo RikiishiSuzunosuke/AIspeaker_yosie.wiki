@@ -20,11 +20,12 @@ Raspberry Piのセットアップは[こちら](https://github.com/RikiishiSuzun
 ・Julius  
 　　追加の細かいものはこちらのページを参照　[ラズパイ4でjulius 4.6をセットアップ](https://qiita.com/en129/items/534781cd3616d87ede78)  
 ・OpenJtalk  
+　　[参考サイト](https://monomonotech.jp/kurage/raspberrypi/raspi_speech_synthesis.html)  
 ・fastText  
-　　インストール手順
-　　$ git clone https://github.com/facebookresearch/fastText.git
-　　$ cd fastText
-　　$ python setup.py install
+　　インストール手順  
+　　$ git clone https://github.com/facebookresearch/fastText.git  
+　　$ cd fastText  
+　　$ python setup.py install  
 ・lxml  
 ・numpy  
 ・random  
