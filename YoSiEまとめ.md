@@ -39,3 +39,16 @@ Raspberry Piのセットアップは[こちら](https://github.com/RikiishiSuzun
 pi/grammarに保存  
 testはテスト用辞書ファイル  
 queは実行用辞書ファイル
+
+## ファイルの説明
+### AIspeaker_yosie
++ 音声ファイル
++ fastText
++ スクレイピングプログラム
++ スクレイピング結果テキストファイル
++ 各種シェルスクリプト
++ 各種Pythonコード
+### grammar
++ 辞書ファイル
++ 辞書ファイル作成時のコンパイル用シェルスクリプト
++ Juliusサーバ立ち上げ用シェルスクリプト
