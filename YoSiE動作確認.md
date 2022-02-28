@@ -1,11 +1,18 @@
+# YoSiEまとめ
 起動時、自動実行ファイル  
 ・pi/AIspeaker_yosie/yosie.sh（スクレイピング・音声ファイル作成・function.py実行）  
-・pi/grammar/julius-g-que.sh（juliusサーバ立ち上げ）  
+・pi/grammar/julius-g-que.sh（julius moduleモードサーバ立ち上げ）  
 ・pi/AIspeaker_yosie/cron.py（定時スクレイピングプログラム）  
 
 手動で実行する場合は、juliusサーバ立ち上げ後にyosie.shを起動すること  
 
-Raspberry Piにインストールしたもの  
+実行に必要なデバイス：マイク、スピーカー  
+操作に必要なデバイス：キーボード、マウス、モニター  
+
+WindowsからRaspberry Piにアクセスする手段：[WinSCP](https://forest.watch.impress.co.jp/library/software/winscp/)  
+※IPアドレスは随時変更されるので、ラズビアンのデスクトップで確認して入力  
+
+### Raspberry Piにインストールしたもの  
 ・Beautifulsoup4  
 ・MeCab  
 ・Julius  
@@ -17,4 +24,9 @@ Raspberry Piにインストールしたもの
 ・re  
 ・requests  
 
-PythonはPython3で実行
+PythonはPython3で実行  
+
+### Juliusの辞書ファイルについて
+pi/grammarに保存  
+testはテスト用辞書ファイル  
+queは実行用辞書ファイル
