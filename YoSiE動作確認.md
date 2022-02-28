@@ -21,6 +21,10 @@ Raspberry Piのセットアップは[こちら](https://github.com/RikiishiSuzun
 　　追加の細かいものはこちらのページを参照　[ラズパイ4でjulius 4.6をセットアップ](https://qiita.com/en129/items/534781cd3616d87ede78)  
 ・OpenJtalk  
 ・fastText  
+　　インストール手順
+　　$ git clone https://github.com/facebookresearch/fastText.git
+　　$ cd fastText
+　　$ python setup.py install
 ・lxml  
 ・numpy  
 ・random  
