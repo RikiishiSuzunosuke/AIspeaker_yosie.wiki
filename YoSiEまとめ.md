@@ -1,5 +1,5 @@
 # YoSiE動作確認
-起動時、自動実行ファイル  
+起動時、自動実行ファイル pi/.config/autostartに以下のファイルを自動実行するプログラム  
 ・pi/AIspeaker_yosie/yosie.sh（スクレイピング・音声ファイル作成・function.py実行）  
 ・pi/grammar/julius-g-que.sh（julius moduleモードサーバ立ち上げ）  
 ・pi/AIspeaker_yosie/cron.py（定時スクレイピングプログラム）  
