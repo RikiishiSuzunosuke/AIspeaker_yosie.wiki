@@ -34,7 +34,6 @@ Raspberry Piのセットアップは[こちら](https://github.com/RikiishiSuzun
 ・OpenJtalk  
 　　[参考サイト](https://monomonotech.jp/kurage/raspberrypi/raspi_speech_synthesis.html)  
 
-PythonはPython3で実行  
 
 ### Juliusの辞書ファイルについて
 pi/grammarに保存  
