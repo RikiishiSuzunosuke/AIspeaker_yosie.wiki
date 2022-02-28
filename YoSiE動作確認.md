@@ -12,6 +12,8 @@
 WindowsからRaspberry Piにアクセスする手段：[WinSCP](https://forest.watch.impress.co.jp/library/software/winscp/)  
 ※IPアドレスは随時変更されるので、ラズビアンのデスクトップで確認して入力  
 
+Raspberry Piのセットアップは[こちら](https://github.com/RikiishiSuzunosuke/AIspeaker_yosie/wiki/Raspberry-Pi%E3%81%AE%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97%E6%89%8B%E9%A0%86)
+
 ### Raspberry Piにインストールしたもの  
 ・Beautifulsoup4  
 ・MeCab  
