@@ -7,4 +7,4 @@
 + [開発日誌(仮)](https://github.com/RikiishiSuzunosuke/AIspeaker_yosie/wiki/%E9%96%8B%E7%99%BA%E6%97%A5%E8%AA%8C%EF%BC%88%E4%BB%AE%EF%BC%89)<br>
   + 開発日誌に書く内容を細々メモしておきましょう。ブログを書くのに役立ちます。
 + [YoSiEまとめ](https://github.com/RikiishiSuzunosuke/AIspeaker_yosie/wiki/YoSiE%E3%81%BE%E3%81%A8%E3%82%81)
-　+ 概要や引継ぎはこれを見てください
+  + 概要や引継ぎはこれを見てください
