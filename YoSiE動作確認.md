@@ -16,7 +16,7 @@ WindowsからRaspberry Piにアクセスする手段：[WinSCP](https://forest.w
 ・Beautifulsoup4  
 ・MeCab  
 ・Julius  
-  追加の細かいものはこちらのページを参照　[ラズパイ4でjulius 4.6をセットアップ](https://qiita.com/en129/items/534781cd3616d87ede78)  
+　　追加の細かいものはこちらのページを参照　[ラズパイ4でjulius 4.6をセットアップ](https://qiita.com/en129/items/534781cd3616d87ede78)  
 ・OpenJtalk  
 ・fastText  
 ・lxml  
