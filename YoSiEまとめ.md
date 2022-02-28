@@ -14,13 +14,10 @@ WindowsからRaspberry Piにアクセスする手段：[WinSCP](https://forest.w
 
 Raspberry Piのセットアップは[こちら](https://github.com/RikiishiSuzunosuke/AIspeaker_yosie/wiki/Raspberry-Pi%E3%81%AE%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97%E6%89%8B%E9%A0%86)
 
-### Raspberry Piにインストールしたもの  
+## Raspberry Piにインストールしたもの  
+### Pythonライブラリ
 ・Beautifulsoup4  
 ・MeCab  
-・Julius  
-　　追加の細かいものはこちらのページを参照　[ラズパイ4でjulius 4.6をセットアップ](https://qiita.com/en129/items/534781cd3616d87ede78)  
-・OpenJtalk  
-　　[参考サイト](https://monomonotech.jp/kurage/raspberrypi/raspi_speech_synthesis.html)  
 ・fastText  
 　　インストール手順  
 　　$ git clone https://github.com/facebookresearch/fastText.git  
@@ -31,6 +28,11 @@ Raspberry Piのセットアップは[こちら](https://github.com/RikiishiSuzun
 ・random  
 ・re  
 ・requests  
+### OSS
+・Julius  
+　　追加の細かいものはこちらのページを参照　[ラズパイ4でjulius 4.6をセットアップ](https://qiita.com/en129/items/534781cd3616d87ede78)  
+・OpenJtalk  
+　　[参考サイト](https://monomonotech.jp/kurage/raspberrypi/raspi_speech_synthesis.html)  
 
 PythonはPython3で実行  
 
