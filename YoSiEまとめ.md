@@ -40,7 +40,7 @@ pi/grammarに保存
 testはテスト用辞書ファイル  
 queは実行用辞書ファイル
 
-## ファイルの説明
+## 主要ファイルの説明
 ### AIspeaker_yosie
 + 音声ファイル
 + fastText
